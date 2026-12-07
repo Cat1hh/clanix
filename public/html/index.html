@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0e">
+  <meta name="description" content="Hospedagem de bots de Discord, games, dados e infraestrutura de IA.">
+  <title>Clanix - Infraestrutura em nuvem</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/public/css/style.css">
+</head>
+
+<body id="top">
+  <a class="skip-link" href="#conteudo">Pular para o conteudo</a>
+
+  <svg class="logo-symbol" width="0" height="0" aria-hidden="true">
+    <symbol id="logo" viewBox="0 0 32 32">
+      <polygon points="16,2 28,9 28,23 16,30 4,23 4,9" fill="#16161c" stroke="#e11d48" stroke-width="1.6" stroke-linejoin="round"/>
+      <g stroke="#e11d48" stroke-width="1.2" stroke-linecap="round" opacity=".75">
+        <path d="M16 16 11 11.5M16 16 11 20.5M16 16 21 12.5M16 16 21 19.5M11 11.5v9M21 12.5v7"/>
+      </g>
+      <g fill="#f8fafc">
+        <circle cx="16" cy="16" r="2.4" fill="#e11d48"/>
+        <circle cx="11" cy="11.5" r="1.7"/>
+        <circle cx="11" cy="20.5" r="1.7"/>
+        <circle cx="21" cy="12.5" r="1.7"/>
+        <circle cx="21" cy="19.5" r="1.7"/>
+      </g>
+    </symbol>
+  </svg>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Principal">
+      <a class="brand" href="#top" aria-label="Clanix - voltar ao inicio">
+        <svg aria-hidden="true"><use href="#logo"/></svg>
+        <span>Clanix</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#infraestrutura">Infraestrutura</a></li>
+        <li><a href="#roadmap">Roadmap</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a class="button button-primary nav-discord" href="#contato">
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"/>
+          </svg>
+          Falar no Discord
+        </a>
+        <button class="menu-button" id="menuBtn" type="button" aria-label="Abrir menu" aria-controls="mobileMenu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <ul class="mobile-menu" id="mobileMenu" hidden>
+      <li><a href="#infraestrutura">Infraestrutura</a></li>
+      <li><a href="#roadmap">Roadmap</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero">
+      <div class="grid-background" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="status-tag">
+            <span class="status-dot"></span>
+            Fase 1 ativa — Hospedagem de Bots
+          </p>
+
+          <h1>A infraestrutura escalável que começa nos bots e evolui para games, dados e IA.</h1>
+          <p class="hero-description">
+            A Clanix nasce focada em estabilidade e baixa latência para bots de Discord, e está preparada para crescer junto com a operação do cliente.
+          </p>
+
+          <div class="hero-actions">
+            <button class="button button-primary copy-trigger" type="button" data-copy>
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/>
+              </svg>
+              Solicitar acesso via Discord
+            </button>
+            <a class="button button-secondary" href="#roadmap">Ver roadmap</a>
+          </div>
+        </div>
+
+        <div class="terminal-wrap">
+          <div class="terminal">
+            <div class="terminal-bar">
+              <span></span>
+              <span></span>
+              <span></span>
+              <small>clanix / painel / bots</small>
+            </div>
+
+            <div class="terminal-content">
+              <div class="metrics">
+                <div class="metric">
+                  <span>Uptime</span>
+                  <strong>99.9%</strong>
+                </div>
+                <div class="metric">
+                  <span>Latencia</span>
+                  <strong>12ms</strong>
+                </div>
+                <div class="metric">
+                  <span>Status</span>
+                  <strong><i></i>Online</strong>
+                </div>
+              </div>
+
+              <div class="console">
+                <p><span class="console-dollar">$</span> clanix deploy ./meu-bot</p>
+                <p class="console-muted">                build concluído em 8s</p>
+                <p class="console-muted">python 3.12 - 1 instancia</p>
+                <p class="console-ok">                bot online e respondendo<span class="cursor"></span></p>
+              </div>
+            </div>
+          </div>
+          <p class="metrics-note">Metricas ilustrativas</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="roadmap">
+      <div class="section-heading">
+        <h2>Arquitetura em evolução</h2>
+        <p>Uma plataforma construída em fases: cada etapa nasce sobre a estabilidade da anterior.</p>
+      </div>
+
+      <div class="roadmap-grid">
+        <article class="card card-active">
+          <div class="card-head">
+            <span class="card-icon">&#9673;</span>
+            <span class="phase phase-active"><i></i>Disponivel agora</span>
+          </div>
+          <small>Fase 1</small>
+          <h3>Clanix Bots</h3>
+          <p>Hospedagem 24/7 para bots de Discord em Python e Node.js, com deploy rápido e execução contínua. Bots pessonalizados para cada servidor e com manutenções se necessário.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <span class="card-icon">&#9638;</span>
+            <span class="phase phase-soon">Em breve</span>
+          </div>
+          <small>Fase 2</small>
+          <h3>Clanix Games</h3>
+          <p>Servidores de alta performance para Minecraft, ARK e outros jogos multiplayer.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <span class="card-icon">&#9633;</span>
+            <span class="phase">Roadmap</span>
+          </div>
+          <small>Fase 3</small>
+          <h3>Clanix Vault / DB</h3>
+          <p>Bancos de dados e armazenamento privado isolado, com foco em segurança e baixa latência.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <span class="card-icon">&#9881;</span>
+            <span class="phase phase-future">Visao futura</span>
+          </div>
+          <small>Fase 4</small>
+          <h3>Clanix AI</h3>
+          <p>Hospedagem e integração de soluções de inteligência artificial sob medida para empresas.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container infrastructure" id="infraestrutura">
+      <article class="card feature-card">
+        <span class="feature-icon">&#9671;</span>
+        <h3>Proteção em camadas</h3>
+        <p>Foco em estabilidade e mitigação contra instabilidades para manter seu serviço no ar.</p>
+      </article>
+      <article class="card feature-card">
+        <span class="feature-icon">&#9638;</span>
+        <h3>Painel unificado SaaS</h3>
+        <p>Uma experiencia limpa para gerenciar bots, games e dados em um so lugar.</p>
+      </article>
+      <article class="card feature-card">
+        <span class="feature-icon">&#9675;</span>
+        <h3>Suporte próximo</h3>
+        <p>Atendimento direto e sem burocracia, com quem entende da arquitetura.</p>
+      </article>
+    </section>
+
+    <section class="section container" id="contato">
+      <div class="contact-card">
+        <h2>Atendimento oficial</h2>
+        <p>Quer hospedar seu bot, tirar dúvidas ou acompanhar o lançamento? Fale direto com a gente no Discord.</p>
+
+        <div class="discord-handle">
+          <span>@</span>
+          <strong>kodasj</strong>
+        </div>
+
+        <button class="button button-primary copy-trigger" id="copyBtn" type="button" data-copy>
+          <span id="copyLabel" role="status" aria-live="polite">Copiar @kodasj</span>
+        </button>
+
+        <p class="contact-note">Adicione <strong>@kodasj</strong> no Discord para planos iniciais, parcerias ou acesso antecipado.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a class="brand" href="#top" aria-label="Clanix - voltar ao inicio">
+        <svg aria-hidden="true"><use href="#logo"/></svg>
+        <span>Clanix</span>
+      </a>
+      <p class="systems-status"><i></i>Todos os sistemas operacionais</p>
+      <p>Contato: <strong>@kodasj</strong></p>
+      <p>&copy; 2026 Clanix. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+ <script src="/public/js/menu.js"></script>
+ <script src="/public/js/copiador.js"></script>
+</body>
+</html>
